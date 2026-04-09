@@ -1,0 +1,164 @@
+body{
+    background-color: oldlace;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+p{
+    text-align: center;
+    font-size: 17px;
+}
+
+img{
+    border-radius: 30px;
+}
+
+div{
+    font-size: 17px;
+}
+
+.client-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+label{
+    font-size: 17px;
+    right: 10px;
+}
+
+@media only screen and (max-width: 600px) {
+
+    .positionLabel{
+        text-align: left;
+        right: 20px;
+    }
+
+    .responsive-image {
+        width: 300px;
+        height: 150px;
+        height: auto;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+
+    .positionLabel{
+        position: absolute;
+        text-align: left;
+        right: 20px;
+    }
+
+    .content-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image-container {
+        text-align: right;
+        margin-left: 100px;
+    }
+
+    .responsive-image {
+        width: 500px;
+        height: 250px;
+        height: auto;
+    }
+
+}
+
+.page-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input[type="submit"]{
+    margin-bottom: 10px;
+}
+
+.contenedor1 {
+    width: 300px;
+    margin: 0 auto;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+.contenedor2{
+    width: 50%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contenedor-comentarios{
+    width: 15%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contenedor-inicio{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.text-container {
+    text-align: left;
+    margin-right: 100px;
+}
+
+.options-container {
+    text-align: left;
+}
+
+.center-items-form{
+    text-align: center;
+}
+
+.center-form{
+    text-align: center;
+}
+
+.background-container {
+    padding: 30px;
+    background-color: white;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+.background-container-clientes {
+    width: 30%;
+    padding: 10px;
+    background-color: white;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #1565c0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+  
+a:hover {
+    color: black;
+}
